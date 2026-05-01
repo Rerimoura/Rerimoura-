@@ -22,7 +22,7 @@
 | [Geo Route Planner](https://github.com/Rerimoura/maps_biz_02) | Geocoding and route optimization for commercial teams | Python · Maps API |
 | [Cross-sell Analyzer](https://github.com/Rerimoura/venn_biz) | Client overlap analysis with Venn diagrams | Python |
 
-📂 [See full portfolio →](https://artools-phi.vercel.app/)
+📂 [See full portfolio →](https://rerissonmoura.com.br)
 
 ---
 
@@ -38,7 +38,7 @@
 ## 📬 Let's connect
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Rerisson%20Moura-0077B5?style=flat&logo=linkedin)](https://linkedin.com/in/rerissonmoura)
-[![Portfolio](https://img.shields.io/badge/Portfolio-artools--phi.vercel.app-black?style=flat&logo=vercel)](https://artools-phi.vercel.app/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-artools--phi.vercel.app-black?style=flat&logo=vercel)](https://rerissonmoura.com.br)
 
 > 🟢 **Open to remote opportunities** — Senior Data Analyst · BI Developer · Analytics Engineer  
 > Compensation preference: USD or CAD
